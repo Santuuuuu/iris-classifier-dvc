@@ -1,0 +1,5 @@
+[core]
+    remote = myremote
+['remote "myremote"']
+    url = gs://mlops-course-warm-access-473514-i7-unique-week2/iris-data
+    projectname = warm-access-473514-i7
