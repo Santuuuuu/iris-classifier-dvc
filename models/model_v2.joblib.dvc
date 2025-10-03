@@ -1,0 +1,5 @@
+outs:
+- md5: 89252361233f35f91e4889fae2e6dac2
+  size: 2561
+  hash: md5
+  path: model_v2.joblib
